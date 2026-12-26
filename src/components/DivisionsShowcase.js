@@ -242,9 +242,9 @@ const FEATURED_CARDS = [
     title: "Software Development",
     theme: "sky",
     image: "/SDhome.webp",
-    imageAlt: "Security-first web, mobile, and API software engineering",
+    imageAlt: "Custom web, mobile, API, and cloud software engineering",
     description:
-      "Build secure web and mobile applications, APIs, backend systems, AI/LLM solutions, and DevSecOps pipelines with security built in.",
+      "Design and build high-performance web and mobile applications, scalable APIs, backend systems, AI/LLM solutions, and automated cloud DevOps pipelines.",
     href: "/software-development",
     Icon: SoftwareDevGraphicIcon,
   },

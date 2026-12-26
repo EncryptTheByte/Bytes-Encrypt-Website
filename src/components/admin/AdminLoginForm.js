@@ -51,20 +51,16 @@ export default function AdminLoginForm() {
     <div className="min-h-screen bg-[#F5F8FD] flex flex-col justify-between px-4 py-8">
       <div className="max-w-md w-full mx-auto my-auto">
         <div className="flex items-center justify-center mb-8">
-          <Link href="/" className="inline-flex items-center gap-2.5">
-            <div className="h-9 w-9 rounded-full overflow-hidden ring-1 ring-slate-900/10 shrink-0">
-              <Image
-                src="/bytesencrypt_logo.jpg"
-                alt="Bytes Encrypt Logo"
-                width={36}
-                height={36}
-                className="h-full w-full object-cover"
-                priority
-              />
-            </div>
-            <span className="font-display text-2xl font-extrabold tracking-[-0.04em] text-[#081C44]">
-              Bytes Encrypt
-            </span>
+          <Link href="/" className="inline-flex items-center justify-center">
+            <Image
+              src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_transparent.svg"
+              alt="Bytes Encrypt"
+              width={200}
+              height={50}
+              className="h-12 w-auto object-contain"
+              priority
+              unoptimized
+            />
           </Link>
         </div>
 

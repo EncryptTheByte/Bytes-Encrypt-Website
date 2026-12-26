@@ -275,24 +275,18 @@ export default function AdminDashboard({
   const sidebarContent = (
     <div className="flex flex-col h-full justify-between p-5">
       <div>
-        <Link href="/" className="flex items-center gap-2.5 px-2 pb-6 border-b border-[#E6ECF5]">
-          <div className="h-8 w-8 rounded-full overflow-hidden ring-1 ring-slate-900/10 shrink-0">
-            <Image
-              src="/bytesencrypt_logo.jpg"
-              alt="Bytes Encrypt Logo"
-              width={32}
-              height={32}
-              className="h-full w-full object-cover"
-            />
-          </div>
-          <div>
-            <span className="block font-display text-lg font-extrabold tracking-[-0.03em] text-[#081C44] leading-none">
-              Bytes Encrypt
-            </span>
-            <span className="block text-[10px] font-mono uppercase tracking-[0.14em] text-[#1F6FE5] mt-1">
-              Admin Console
-            </span>
-          </div>
+        <Link href="/" className="flex flex-col gap-1.5 px-2 pb-6 border-b border-[#E6ECF5]">
+          <Image
+            src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_transparent.svg"
+            alt="Bytes Encrypt"
+            width={156}
+            height={39}
+            className="h-9 w-auto object-contain self-start"
+            unoptimized
+          />
+          <span className="block text-[10px] font-mono uppercase tracking-[0.14em] text-[#1F6FE5]">
+            Admin Console
+          </span>
         </Link>
 
         <nav className="mt-6 space-y-1.5" aria-label="Admin sidebar">

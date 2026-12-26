@@ -95,18 +95,16 @@ export default function Footer() {
         {/* Main Footer Grid */}
         <div className="py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
           <div className="lg:col-span-2">
-            <Link href="/" className="inline-flex items-center gap-2.5">
-              <div className="h-8 w-8 rounded-full overflow-hidden ring-1 ring-white/20 shrink-0">
+            <Link href="/" className="inline-flex items-center">
+              <span className="inline-flex items-center rounded-xl border border-white/15 bg-[#0B1026] px-2.5 py-1 shadow-sm">
                 <Image
-                  src="/bytesencrypt_logo.jpg"
-                  alt="Bytes Encrypt Logo"
-                  width={32}
-                  height={32}
-                  className="h-full w-full object-cover"
+                  src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_dark.svg"
+                  alt="Bytes Encrypt"
+                  width={164}
+                  height={41}
+                  className="h-9 w-auto object-contain"
+                  unoptimized
                 />
-              </div>
-              <span className="text-[15px] font-semibold tracking-tight text-white">
-                Bytes Encrypt
               </span>
             </Link>
             <p className="mt-3 text-xs leading-relaxed text-slate-300 max-w-xs">

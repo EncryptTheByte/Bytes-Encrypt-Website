@@ -24,9 +24,30 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://bytes-encrypt-site.vercel.app"),
   title: "Bytes Encrypt — Elevate Your Cybersecurity with Research-Driven Solutions",
   description:
     "Penetration testing, red teaming, threat-modeled software development, and hands-on live-lab security training by Bytes Encrypt.",
+  openGraph: {
+    title: "Bytes Encrypt — Elevate Your Cybersecurity with Research-Driven Solutions",
+    description:
+      "Penetration testing, red teaming, threat-modeled software development, and hands-on live-lab security training by Bytes Encrypt.",
+    images: [
+      {
+        url: "/BytesEncrypt_brand_kit/3_social/share_preview_dark_1200x630.png",
+        width: 1200,
+        height: 630,
+        alt: "Bytes Encrypt",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Bytes Encrypt — Elevate Your Cybersecurity with Research-Driven Solutions",
+    description:
+      "Penetration testing, red teaming, threat-modeled software development, and hands-on live-lab security training by Bytes Encrypt.",
+    images: ["/BytesEncrypt_brand_kit/3_social/share_preview_dark_1200x630.png"],
+  },
 };
 
 export default function RootLayout({ children }) {

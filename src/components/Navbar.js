@@ -156,25 +156,21 @@ export default function Navbar() {
     <>
       <header className="sticky top-0 z-50 bg-white/92 backdrop-blur-md border-b border-slate-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-6">
-          {/* Minimal Bold Xerodays-style Brand Wordmark */}
+          {/* Minimal Brand Wordmark */}
           <Link
             href="/"
             onClick={(e) => handleHashNavigation(e, "/")}
-            className="flex items-center gap-2.5 shrink-0 group focus:outline-none"
+            className="flex items-center shrink-0 group focus:outline-none"
           >
-            <div className="h-8 w-8 rounded-full overflow-hidden ring-1 ring-slate-900/10 shrink-0">
-              <Image
-                src="/bytesencrypt_logo.jpg"
-                alt="Bytes Encrypt Logo"
-                width={32}
-                height={32}
-                className="h-full w-full object-cover"
-                priority
-              />
-            </div>
-            <span className="font-display text-xl sm:text-[22px] font-extrabold tracking-[-0.04em] text-black">
-              Bytes Encrypt
-            </span>
+            <Image
+              src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_transparent.svg"
+              alt="Bytes Encrypt"
+              width={184}
+              height={46}
+              className="h-10 sm:h-11 w-auto object-contain"
+              priority
+              unoptimized
+            />
           </Link>
 
           {/* Desktop Centered Nav */}
@@ -339,20 +335,20 @@ export default function Navbar() {
         >
           <div>
             <div className="flex items-center justify-between pb-5 border-b border-slate-100">
-              <div className="flex items-center gap-2.5">
-                <div className="h-8 w-8 rounded-full overflow-hidden ring-1 ring-slate-900/10 shrink-0">
-                  <Image
-                    src="/bytesencrypt_logo.jpg"
-                    alt="Bytes Encrypt Logo"
-                    width={32}
-                    height={32}
-                    className="h-full w-full object-cover"
-                  />
-                </div> 
-                <span className="font-display text-lg font-extrabold text-black">
-                  Bytes Encrypt
-                </span>
-              </div>
+              <Link
+                href="/"
+                onClick={(e) => handleHashNavigation(e, "/")}
+                className="flex items-center shrink-0 focus:outline-none"
+              >
+                <Image
+                  src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_transparent.svg"
+                  alt="Bytes Encrypt"
+                  width={160}
+                  height={40}
+                  className="h-9 sm:h-10 w-auto object-contain"
+                  unoptimized
+                />
+              </Link>
               <button
                 type="button"
                 onClick={() => setMobileOpen(false)}

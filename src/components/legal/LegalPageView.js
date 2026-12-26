@@ -61,21 +61,17 @@ export default function LegalPageView({
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
           <Link
             href="/"
-            className="flex items-center gap-2.5 shrink-0 focus:outline-none"
+            className="flex items-center shrink-0 focus:outline-none"
           >
-            <div className="h-8 w-8 rounded-full overflow-hidden ring-1 ring-slate-900/10 shrink-0">
-              <Image
-                src="/bytesencrypt_logo.jpg"
-                alt="Bytes Encrypt Logo"
-                width={32}
-                height={32}
-                className="h-full w-full object-cover"
-                priority
-              />
-            </div>
-            <span className="font-display text-xl sm:text-[22px] font-extrabold tracking-[-0.04em] text-black">
-              Bytes Encrypt
-            </span>
+            <Image
+              src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_transparent.svg"
+              alt="Bytes Encrypt"
+              width={176}
+              height={44}
+              className="h-10 sm:h-11 w-auto object-contain"
+              priority
+              unoptimized
+            />
           </Link>
 
           <div className="flex items-center gap-3 sm:gap-5">
