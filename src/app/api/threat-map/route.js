@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 
 const REMOTE_THREAT_MAP_URL =
-  "https://raw.githubusercontent.com/Kartikey-Pathak/BytesEncrypt_SITE/threat-map-data/public/threat-map.svg";
+  "https://raw.githubusercontent.com/EncryptTheByte/Bytes-Encrypt-Website/threat-map-data/public/threat-map.svg";
 
 const SVG_HEADERS = {
   "Content-Type": "image/svg+xml; charset=utf-8",
