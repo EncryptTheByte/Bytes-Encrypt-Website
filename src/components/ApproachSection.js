@@ -6,6 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { Bug01Icon, SourceCodeIcon } from "@hugeicons/core-free-icons";
 import PastelHoverCard from "@/components/services/shared/PastelHoverCard";
+import SafeImage from "@/components/ui/SafeImage";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -63,12 +64,32 @@ export default function ApproachSection() {
     <section
       ref={sectionRef}
       id="approach"
-      className="relative bg-white py-20 mt-10 sm:py-28 overflow-hidden scroll-mt-20"
+      className="relative bg-white py-16 sm:py-24 lg:py-28 mt-10 overflow-hidden scroll-mt-20"
     >
+      {/* Mobile-only full-bleed background evolution visual */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-0 lg:hidden"
+      >
+        <SafeImage
+          src="/evolution-timeline.jpg"
+          fallbackSrc="/about-practice.jpg"
+          alt=""
+          sizes="100vw"
+          className="object-cover object-center brightness-105 contrast-[1.04] saturate-105 select-none"
+        />
+      </div>
+
+      {/* Smooth mobile white fade behind text, matching Our Approach */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-b from-white/90 via-white/80 to-white/55 lg:hidden"
+      />
+
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Side: Evolution visual aligned with container / BytesEncrypt logo */}
-          <div className="lg:col-span-6 relative lg:scale-[1.08] lg:origin-left">
+          <div className="hidden lg:block lg:col-span-6 relative lg:scale-[1.08] lg:origin-left">
             <img
               src="/evolution-timeline.jpg"
               alt="Evolution of Computers (1970s–2020s+) and Evolution of Cyber Attacks"

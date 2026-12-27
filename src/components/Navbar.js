@@ -165,9 +165,9 @@ export default function Navbar() {
             <Image
               src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_transparent.svg"
               alt="Bytes Encrypt"
-              width={184}
-              height={46}
-              className="h-10 sm:h-11 w-auto object-contain"
+              width={272}
+              height={68}
+              className="h-14 sm:h-16 w-auto object-contain"
               priority
               unoptimized
             />
@@ -278,24 +278,30 @@ export default function Navbar() {
             </Link>
           </nav>
 
-          {/* Right Action Area matching Xerodays Circular Blue Icon + Label */}
+          {/* Right Action Area */}
           <div className="flex items-center gap-4">
             <Link
               href="/#contact"
               onClick={(e) => handleHashNavigation(e, "/#contact")}
-              className="hidden sm:flex items-center gap-3 group"
+              className="hidden sm:inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-[#4338CA] via-[#0B4FF0] to-[#0D9488] p-1.5 pr-4 text-white shadow-[0_14px_30px_-10px_rgba(11,79,240,0.55)] hover:shadow-[0_18px_36px_-8px_rgba(67,56,202,0.62)] hover:-translate-y-0.5 transition-all duration-300 group shrink-0"
             >
-              <span className="h-10 w-10 rounded-full bg-[#0B4FF0] text-white flex items-center justify-center shadow-[0_10px_24px_-8px_rgba(11,79,240,0.65)] group-hover:bg-[#083EC2] transition-colors shrink-0">
-                <HugeiconsIcon icon={AiMail01Icon} size={18} strokeWidth={1.8} />
+              <span className="h-9 w-9 rounded-full bg-white/18 border border-white/25 text-white flex items-center justify-center group-hover:bg-white group-hover:text-[#0B4FF0] transition-colors duration-300 shrink-0">
+                <HugeiconsIcon icon={AiMail01Icon} size={17} strokeWidth={1.9} />
               </span>
               <span className="leading-tight text-left">
-                <span className="block text-[11px] text-[#5D687D]">
+                <span className="block text-[10px] font-semibold uppercase tracking-[0.08em] text-white/85">
                   Direct Contact
                 </span>
-                <span className="block text-xs font-bold text-[#081C44] group-hover:text-[#0B4FF0] transition-colors">
+                <span className="block text-xs font-extrabold tracking-tight text-white">
                   Get a Quote
                 </span>
               </span>
+              <HugeiconsIcon
+                icon={ArrowRight01Icon}
+                size={14}
+                strokeWidth={2.2}
+                className="text-white/85 group-hover:translate-x-0.5 group-hover:text-white transition-all duration-300 shrink-0"
+              />
             </Link>
 
             <button
@@ -343,9 +349,9 @@ export default function Navbar() {
                 <Image
                   src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_transparent.svg"
                   alt="Bytes Encrypt"
-                  width={160}
-                  height={40}
-                  className="h-9 sm:h-10 w-auto object-contain"
+                  width={224}
+                  height={56}
+                  className="h-12 sm:h-14 w-auto object-contain"
                   unoptimized
                 />
               </Link>
@@ -412,8 +418,9 @@ export default function Navbar() {
           <Link
             href="/#contact"
             onClick={(e) => handleHashNavigation(e, "/#contact")}
-            className="mt-6 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full text-sm font-semibold bg-[#0B4FF0] text-white hover:bg-[#083EC2] transition-colors shadow-lg"
+            className="mt-6 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full text-sm font-bold bg-gradient-to-r from-[#4338CA] via-[#0B4FF0] to-[#0D9488] text-white hover:shadow-[0_16px_32px_-8px_rgba(11,79,240,0.55)] hover:-translate-y-0.5 transition-all duration-300 shadow-lg"
           >
+            <HugeiconsIcon icon={AiMail01Icon} size={16} strokeWidth={1.9} />
             <span>Get a Quote</span>
             <HugeiconsIcon icon={ArrowRight01Icon} size={15} strokeWidth={2} />
           </Link>

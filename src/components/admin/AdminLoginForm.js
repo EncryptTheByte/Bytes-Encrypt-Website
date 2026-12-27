@@ -55,9 +55,9 @@ export default function AdminLoginForm() {
             <Image
               src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_transparent.svg"
               alt="Bytes Encrypt"
-              width={200}
-              height={50}
-              className="h-12 w-auto object-contain"
+              width={300}
+              height={75}
+              className="h-16 sm:h-20 w-auto object-contain"
               priority
               unoptimized
             />

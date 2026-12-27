@@ -96,13 +96,13 @@ export default function Footer() {
         <div className="py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
           <div className="lg:col-span-2">
             <Link href="/" className="inline-flex items-center">
-              <span className="inline-flex items-center rounded-xl border border-white/15 bg-[#0B1026] px-2.5 py-1 shadow-sm">
+              <span className="inline-flex items-center rounded-xl border border-white/15 bg-[#0B1026] px-3 py-1 shadow-sm">
                 <Image
                   src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_dark.svg"
                   alt="Bytes Encrypt"
-                  width={164}
-                  height={41}
-                  className="h-9 w-auto object-contain"
+                  width={256}
+                  height={64}
+                  className="h-14 sm:h-16 w-auto object-contain"
                   unoptimized
                 />
               </span>

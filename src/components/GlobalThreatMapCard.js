@@ -8,8 +8,8 @@ export default function GlobalThreatMapCard() {
   const [imgError, setImgError] = useState(false);
 
   return (
-    <div className="w-full h-full flex flex-col rounded-2xl border border-[#E6ECF5] bg-[#F8FBFF] shadow-[0_24px_65px_-18px_rgba(8,28,68,0.16)] overflow-hidden">
-      <div className="relative w-full flex-1 aspect-[2000/1280] lg:min-h-[470px] bg-[#F8FBFF] overflow-hidden flex items-center justify-center">
+    <div className="w-full flex flex-col rounded-2xl border border-[#E6ECF5] bg-[#F8FBFF] shadow-[0_24px_65px_-18px_rgba(8,28,68,0.16)] overflow-hidden">
+      <div className="relative w-full aspect-[2000/1280] bg-[#F8FBFF] overflow-hidden flex items-center justify-center">
         {imgError ? (
           <div className="flex flex-col items-center justify-center p-6 text-center bg-[#F8FBFF]">
             <HugeiconsIcon

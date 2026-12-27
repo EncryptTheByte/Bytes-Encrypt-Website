@@ -66,9 +66,9 @@ export default function LegalPageView({
             <Image
               src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_transparent.svg"
               alt="Bytes Encrypt"
-              width={176}
-              height={44}
-              className="h-10 sm:h-11 w-auto object-contain"
+              width={272}
+              height={68}
+              className="h-14 sm:h-16 w-auto object-contain"
               priority
               unoptimized
             />

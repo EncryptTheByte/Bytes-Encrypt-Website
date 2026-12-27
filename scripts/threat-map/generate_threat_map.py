@@ -262,10 +262,10 @@ def generate_svg(data_by_continent, svg_base_content, is_fallback, updated_iso):
 
     # Top-left: LIVE THREAT MAP + Last updated + single-line animated Threat Origins
     injection_svg += f"""
-    <g transform="translate(40, 66)">
+    <g transform="translate(36, 54)">
       <text x="0" y="0" fill="#0B4FF0" font-family="Inter, Plus Jakarta Sans, sans-serif" font-size="52" font-weight="900" letter-spacing="1.2">LIVE THREAT MAP</text>
-      <text x="0" y="48" fill="#081C44" font-family="Inter, Plus Jakarta Sans, sans-serif" font-size="31" font-weight="700">Last updated: <tspan fill="#0284C7">{updated_iso[:19].replace("T", " ")} UTC</tspan></text>
-      <text x="0" y="102" fill="#081C44" font-family="Inter, Plus Jakarta Sans, sans-serif" font-size="34" font-weight="800">Threat Origins:</text>
+      <text x="0" y="44" fill="#081C44" font-family="Inter, Plus Jakarta Sans, sans-serif" font-size="31" font-weight="700">Last updated: <tspan fill="#0284C7">{updated_iso[:19].replace("T", " ")} UTC</tspan></text>
+      <text x="0" y="92" fill="#081C44" font-family="Inter, Plus Jakarta Sans, sans-serif" font-size="34" font-weight="800">Threat Origins:</text>
     """
     if countries:
         num_countries = len(countries)
@@ -274,7 +274,7 @@ def generate_svg(data_by_continent, svg_base_content, is_fallback, updated_iso):
         for idx, country_name in enumerate(countries):
             if num_countries == 1:
                 injection_svg += (
-                    f'<text x="0" y="148" fill="#DC2626" font-family="Inter, Plus Jakarta Sans, sans-serif" '
+                    f'<text x="0" y="134" fill="#DC2626" font-family="Inter, Plus Jakarta Sans, sans-serif" '
                     f'font-size="30" font-weight="800">{country_name}</text>'
                 )
             else:
@@ -292,7 +292,7 @@ def generate_svg(data_by_continent, svg_base_content, is_fallback, updated_iso):
                     vals = "0;0;1;1;0;0"
                     kts = f"0;{t0:.5f};{t_in:.5f};{t_out:.5f};{t1:.5f};1"
                 injection_svg += (
-                    f'<text x="0" y="148" fill="#DC2626" font-family="Inter, Plus Jakarta Sans, sans-serif" '
+                    f'<text x="0" y="134" fill="#DC2626" font-family="Inter, Plus Jakarta Sans, sans-serif" '
                     f'font-size="30" font-weight="800" opacity="0">{country_name}'
                     f'<animate attributeName="opacity" values="{vals}" keyTimes="{kts}" '
                     f'dur="{total_origin_dur}s" repeatCount="indefinite"/></text>'
@@ -302,9 +302,9 @@ def generate_svg(data_by_continent, svg_base_content, is_fallback, updated_iso):
     # Top-right: RECENT THREATS scrolling panel (BytesEncrypt multi-color theme)
     if all_threats:
         list_x = SVG_WIDTH - 708
-        list_y = 26
+        list_y = 14
         list_w = 680
-        list_h = 310
+        list_h = 360
         item_height = 36
         sorted_threats = sorted(all_threats, key=lambda x: x["ip"])
         num_items = len(sorted_threats)
@@ -315,13 +315,13 @@ def generate_svg(data_by_continent, svg_base_content, is_fallback, updated_iso):
         injection_svg += f"""
         <defs>
           <clipPath id="be-recent-clip">
-            <rect x="{list_x + 20}" y="{list_y + 70}" width="{list_w - 40}" height="{list_h - 84}" rx="6"/>
+            <rect x="{list_x + 20}" y="{list_y + 56}" width="{list_w - 40}" height="{list_h - 68}" rx="6"/>
           </clipPath>
         </defs>
         <rect x="{list_x}" y="{list_y}" width="{list_w}" height="{list_h}" rx="16" fill="#FFFFFF" fill-opacity="0.96" stroke="#CBD5E1" stroke-width="2"/>
-        <circle cx="{list_x + 30}" cy="{list_y + 35}" r="6.5" fill="#DC2626"/>
-        <text x="{list_x + 48}" y="{list_y + 44}" fill="#0B4FF0" font-family="Inter, Plus Jakarta Sans, sans-serif" font-size="30" font-weight="900" letter-spacing="0.9">RECENT THREATS</text>
-        <line x1="{list_x + 20}" y1="{list_y + 62}" x2="{list_x + list_w - 20}" y2="{list_y + 62}" stroke="#E2E8F0" stroke-width="1.5"/>
+        <circle cx="{list_x + 30}" cy="{list_y + 27}" r="6.5" fill="#DC2626"/>
+        <text x="{list_x + 48}" y="{list_y + 36}" fill="#0B4FF0" font-family="Inter, Plus Jakarta Sans, sans-serif" font-size="30" font-weight="900" letter-spacing="0.9">RECENT THREATS</text>
+        <line x1="{list_x + 20}" y1="{list_y + 50}" x2="{list_x + list_w - 20}" y2="{list_y + 50}" stroke="#E2E8F0" stroke-width="1.5"/>
         <g clip-path="url(#be-recent-clip)">
           <g>
         """
@@ -332,7 +332,7 @@ def generate_svg(data_by_continent, svg_base_content, is_fallback, updated_iso):
             raw_cve = t.get("cve")
             cve = raw_cve if raw_cve and str(raw_cve) != "N/A" else "CVE"
             cve_color = theme_row_colors[i % len(theme_row_colors)]
-            text_y = list_y + 100 + (i * item_height)
+            text_y = list_y + 82 + (i * item_height)
             injection_svg += (
                 f'<text x="{list_x + 22}" y="{text_y}" font-family="Inter, Plus Jakarta Sans, sans-serif" font-size="23" font-weight="700">'
                 f'<tspan fill="#081C44">{host_label}</tspan>'

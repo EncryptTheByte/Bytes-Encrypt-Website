@@ -283,13 +283,13 @@ export function ServicesPathways({ onSelectPillar }) {
             >
               <div
                 ref={hubRef}
-                className="flex h-[74px] w-[74px] lg:h-[84px] lg:w-[84px] items-center justify-center overflow-hidden rounded-[20px] lg:rounded-[22px] bg-white p-1.5 shadow-[0_16px_32px_-12px_rgba(11,13,18,0.22)] ring-1 ring-slate-900/10 transition-transform duration-300 ease-out hover:scale-[1.04]"
+                className="flex h-[88px] w-[88px] lg:h-[104px] lg:w-[104px] items-center justify-center overflow-hidden rounded-[22px] lg:rounded-[26px] bg-white p-1.5 shadow-[0_16px_32px_-12px_rgba(11,13,18,0.22)] ring-1 ring-slate-900/10 transition-transform duration-300 ease-out hover:scale-[1.04]"
               >
                 <Image
                   src="/BytesEncrypt_brand_kit/4_favicon/android-chrome-512x512.png"
                   alt="Bytes Encrypt logo"
-                  width={84}
-                  height={84}
+                  width={104}
+                  height={104}
                   priority
                   className="h-full w-full object-contain rounded-[14px]"
                 />
@@ -377,12 +377,12 @@ export function ServicesPathways({ onSelectPillar }) {
               hoverTranslateY={-42}
               hoverRotation={14}
             >
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-white p-1 shadow-[0_12px_24px_-10px_rgba(11,13,18,0.22)] ring-1 ring-slate-900/10">
+              <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-white p-1 shadow-[0_12px_24px_-10px_rgba(11,13,18,0.22)] ring-1 ring-slate-900/10">
                 <Image
                   src="/BytesEncrypt_brand_kit/4_favicon/android-chrome-512x512.png"
                   alt="Bytes Encrypt logo"
-                  width={56}
-                  height={56}
+                  width={64}
+                  height={64}
                   priority
                   className="h-full w-full object-contain rounded-xl"
                 />

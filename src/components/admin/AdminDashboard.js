@@ -279,9 +279,9 @@ export default function AdminDashboard({
           <Image
             src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_transparent.svg"
             alt="Bytes Encrypt"
-            width={156}
-            height={39}
-            className="h-9 w-auto object-contain self-start"
+            width={224}
+            height={56}
+            className="h-12 sm:h-14 w-auto object-contain self-start"
             unoptimized
           />
           <span className="block text-[10px] font-mono uppercase tracking-[0.14em] text-[#1F6FE5]">
