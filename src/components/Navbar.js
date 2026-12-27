@@ -290,10 +290,10 @@ export default function Navbar() {
               </span>
               <span className="leading-tight text-left">
                 <span className="block text-[10px] font-semibold uppercase tracking-[0.08em] text-white/85">
-                  Direct Contact
-                </span>
+                  Get Started
+                </span>{" "}
                 <span className="block text-xs font-extrabold tracking-tight text-white">
-                  Get a Quote
+                  Request Consultation
                 </span>
               </span>
               <HugeiconsIcon
@@ -421,7 +421,7 @@ export default function Navbar() {
             className="mt-6 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full text-sm font-bold bg-gradient-to-r from-[#4338CA] via-[#0B4FF0] to-[#0D9488] text-white hover:shadow-[0_16px_32px_-8px_rgba(11,79,240,0.55)] hover:-translate-y-0.5 transition-all duration-300 shadow-lg"
           >
             <HugeiconsIcon icon={AiMail01Icon} size={16} strokeWidth={1.9} />
-            <span>Get a Quote</span>
+            <span>Request Consultation</span>
             <HugeiconsIcon icon={ArrowRight01Icon} size={15} strokeWidth={2} />
           </Link>
         </aside>
