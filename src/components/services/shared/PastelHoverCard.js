@@ -84,7 +84,7 @@ export default function PastelHoverCard({
       ref={cardRef}
       onMouseEnter={animateIn}
       onMouseLeave={animateOut}
-      className={`group relative overflow-hidden rounded-2xl border shadow-[0_14px_40px_-14px_rgba(15,23,42,0.08)] hover:-translate-y-1 transition-all duration-300 ${palette.cardClass} ${className}`}
+      className={`group relative overflow-hidden rounded-2xl border opacity-100 shadow-[0_14px_40px_-14px_rgba(15,23,42,0.08)] hover:-translate-y-1 transition-[transform,box-shadow,border-color] duration-300 ${palette.cardClass} ${className}`}
     >
       <div
         ref={bgLayerRef}

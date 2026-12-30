@@ -9,48 +9,44 @@ gsap.registerPlugin(ScrollTrigger);
 
 const CLIENT_REVIEWS = [
   {
-    id: "retail-pentest",
+    id: "incident-response",
     theme: "indigo",
-    initial: "R",
-    name: "Product Engineering",
-    location: "Retail & eCommerce",
-    serviceTag: "Penetration Testing",
+    initial: "C",
+    name: "Cybersecurity & Incident Response",
+    location: "Incident Investigation • Architecture Review & VAPT",
     stars: 5,
     quote:
-      "Every automated scan showed green until Bytes Encrypt demonstrated the staging login and reset chain on screen, with fixes ready for our developers.",
+      "Through detailed incident investigation and root cause analysis, we identified critical security gaps and provided actionable recommendations. The architecture review and VAPT helped strengthen the client’s overall security posture.",
   },
   {
-    id: "saas-web-api",
+    id: "security-awareness",
     theme: "sky",
     initial: "S",
-    name: "Platform Team",
-    location: "SaaS & Cloud",
-    serviceTag: "Secure Web & API Build",
+    name: "Security Awareness & Operations",
+    location: "Phishing Simulation • Employee Security Training",
     stars: 5,
     quote:
-      "Having offensive testers beside our engineers from sprint one meant login, roles, and per-tenant access control shipped verified before launch.",
+      "The phishing simulation and security awareness training helped employees recognize real-world cyber threats, identify suspicious emails, and develop safer security practices across the organization.",
   },
   {
-    id: "campus-forensics",
+    id: "software-cloud",
     theme: "mint",
-    initial: "L",
-    name: "Engineering Cohort",
-    location: "Campus Live Labs",
-    serviceTag: "Digital Forensics Training",
+    initial: "S",
+    name: "Software & Cloud Engineering",
+    location: "Software Development • AWS Infrastructure & Deployment",
     stars: 5,
     quote:
-      "We loved the live labs—building a private network, running real attacks, and investigating the forensic trace beat every static slide course.",
+      "From software development to building AWS infrastructure and deployment pipelines, we delivered scalable solutions designed for performance, reliability, and secure cloud operations.",
   },
   {
-    id: "corporate-awareness",
+    id: "training-education",
     theme: "peach",
-    initial: "O",
-    name: "Operations & Finance",
-    location: "Corporate Security",
-    serviceTag: "Live Attack & Phishing",
+    initial: "C",
+    name: "Cybersecurity Training & Education",
+    location: "Engineering College • Practical Cybersecurity Training",
     stars: 5,
     quote:
-      "Watching an inbox takeover happen live in five minutes left every department pausing before clicking unexpected links or invoice approvals.",
+      "The hands-on cybersecurity training provided students with practical insights into modern cyber threats, security practices, and real-world scenarios, helping bridge the gap between academic learning and industry requirements.",
   },
 ];
 
@@ -147,26 +143,20 @@ export default function SpotlightCarousel() {
                   </div>
 
                   <div>
-                    <div className="mt-6 flex items-center gap-3">
+                    <div className="mt-6 flex items-start gap-3">
                       <span
                         className={`h-10 w-10 rounded-full bg-gradient-to-br ${palette.hoverGrad} text-white group-hover:bg-none group-hover:bg-white group-hover:text-[#081C44] font-display text-sm font-bold flex items-center justify-center shrink-0 transition-all duration-300 shadow-xs`}
                       >
                         {review.initial}
                       </span>
                       <div className="min-w-0">
-                        <p className="font-display text-sm font-bold text-[#081C44] group-hover:text-white truncate transition-colors duration-300">
+                        <p className="font-display text-sm font-bold text-[#081C44] group-hover:text-white leading-snug transition-colors duration-300">
                           {review.name}
                         </p>
-                        <p className="text-xs text-[#435066] group-hover:text-white/80 truncate transition-colors duration-300">
+                        <p className="mt-0.5 text-xs text-[#435066] group-hover:text-white/80 leading-snug transition-colors duration-300">
                           {review.location}
                         </p>
                       </div>
-                    </div>
-
-                    <div
-                      className={`mt-4 pt-3.5 border-t border-[#081C44]/10 group-hover:border-white/20 text-[11px] font-semibold ${palette.categoryClass} group-hover:text-white transition-colors duration-300`}
-                    >
-                      {review.serviceTag}
                     </div>
                   </div>
                 </>

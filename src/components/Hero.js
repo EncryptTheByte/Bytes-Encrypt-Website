@@ -148,7 +148,7 @@ export default function Hero() {
 
             <form
               onSubmit={handleHeroEmailSubmit}
-              className="mt-8 flex items-center max-w-md rounded-full bg-white border border-slate-100 shadow-[0_18px_45px_-12px_rgba(8,28,68,0.14)] p-1.5 pl-6"
+              className="mt-8 flex items-center max-w-md rounded-full bg-white border-2 border-[#0B4FF0]/35 focus-within:border-[#0B4FF0] shadow-[0_18px_45px_-12px_rgba(8,28,68,0.14)] p-1.5 pl-6 transition-colors"
             >
               <input
                 type="email"
@@ -162,7 +162,7 @@ export default function Hero() {
               <button
                 type="submit"
                 aria-label="Continue with email"
-                className="h-11 w-11 rounded-full bg-[#0B4FF0] hover:bg-[#083EC2] text-white flex items-center justify-center shrink-0 transition-colors cursor-pointer shadow-[0_8px_20px_-6px_rgba(11,79,240,0.6)]"
+                className="h-11 w-11 rounded-full bg-[#0B4FF0] hover:bg-[#083EC2] border-2 border-[#93C5FD]/80 text-white flex items-center justify-center shrink-0 transition-colors cursor-pointer shadow-[0_8px_20px_-6px_rgba(11,79,240,0.6)]"
               >
                 <HugeiconsIcon
                   icon={ArrowRight01Icon}

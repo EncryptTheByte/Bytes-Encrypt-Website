@@ -6,7 +6,6 @@ import gsap from "gsap";
 import { HugeiconsIcon } from "@hugeicons/react";
 import {
   CircleCheckIcon,
-  HappyIcon,
   SmileIcon,
 } from "@hugeicons/core-free-icons";
 import Navbar from "@/components/Navbar";
@@ -267,77 +266,10 @@ export default function AboutPageView() {
                     className="object-cover object-center"
                   />
                 </div>
-
-                {/* Practice Highlights + Outcomes */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start pt-1">
-                  <div className="space-y-3">
-                    <h3 className="font-display text-base sm:text-lg font-bold text-[#081C44]">
-                      {ABOUT_DATA.highlightsHeading}
-                    </h3>
-                    <ul className="space-y-3.5 pt-1">
-                      {ABOUT_DATA.highlights.map((item) => (
-                        <li
-                          key={item}
-                          className="flex items-start gap-3 text-sm text-[#081C44] leading-relaxed"
-                        >
-                          <span className="inline-flex h-7 w-7 rounded-full bg-[#EEF4FE] border border-[#C9E0FC] text-[#0B4FF0] items-center justify-center shrink-0 mt-0.5">
-                            <HugeiconsIcon
-                              icon={SmileIcon}
-                              size={16}
-                              strokeWidth={1.9}
-                            />
-                          </span>
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <div className="space-y-3">
-                    <h3 className="font-display text-base sm:text-lg font-bold text-[#081C44]">
-                      {ABOUT_DATA.deliverablesHeading}
-                    </h3>
-                    <ul className="space-y-3.5 pt-1">
-                      {ABOUT_DATA.deliverables.map((item) => (
-                        <li
-                          key={item}
-                          className="flex items-start gap-3 text-sm text-[#5D687D] leading-relaxed"
-                        >
-                          <span className="inline-flex h-7 w-7 rounded-full bg-[#E6F5EC] border border-[#C9E9D5] text-[#047857] items-center justify-center shrink-0 mt-0.5">
-                            <HugeiconsIcon
-                              icon={HappyIcon}
-                              size={16}
-                              strokeWidth={1.9}
-                            />
-                          </span>
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
-
-                {/* Unified Practice Blueprint */}
-                <div className="relative aspect-[97/70] overflow-hidden rounded-2xl border border-[#E6ECF5] bg-[#0B0D12] shadow-[0_18px_45px_-15px_rgba(8,28,68,0.1)]">
-                  <SafeImage
-                    src={ABOUT_DATA.blueprintImage}
-                    fallbackSrc="/approach-cyber.svg"
-                    alt={ABOUT_DATA.blueprintImageAlt}
-                    sizes="(max-width: 1024px) 100vw, 66vw"
-                    className="object-contain"
-                  />
-                </div>
               </div>
             </div>
           </div>
         </section>
-
-        <CertificationsSection
-          heading={ABOUT_DATA.certificationsSection.heading}
-          intro={ABOUT_DATA.certificationsSection.intro}
-          items={ABOUT_DATA.certificationsSection.items}
-          footnote={ABOUT_DATA.certificationsSection.footnote}
-        />
 
         {/* Three Disciplines Grid */}
         <section className="bg-white py-16 sm:py-20 border-b border-[#E6ECF5]">
@@ -440,6 +372,13 @@ export default function AboutPageView() {
             </div>
           </div>
         </section>
+
+        <CertificationsSection
+          heading={ABOUT_DATA.certificationsSection.heading}
+          intro={ABOUT_DATA.certificationsSection.intro}
+          items={ABOUT_DATA.certificationsSection.items}
+          footnote={ABOUT_DATA.certificationsSection.footnote}
+        />
 
         {/* Full-Width Practice Banner */}
         {ABOUT_DATA.impactBanner && (
