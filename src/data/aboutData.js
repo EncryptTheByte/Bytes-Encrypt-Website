@@ -5,10 +5,11 @@ export const ABOUT_DATA = {
   eyebrow:
     "About Us — Cyber Security · Software Development · Live-Lab Training",
   overviewHeading:
-    "Built by the people who break systems, for teams who rely on them.",
+    "Securing Digital Possibilities. Building a Safer Future.",
   overviewParagraphs: [
-    "Most security programs stop at automated surface scans, most software gets security bolted on in the final week, and most training relies on slide decks forgotten within days. Bytes Encrypt works the other way round.",
-    "We unite offensive cyber security, threat-modeled software engineering, and live-lab training under one roof—helping growing companies, engineering teams, and institutions uncover hidden risks, build resilient products, and turn people into a confident line of defense.",
+    "Bytes Encrypt is a cybersecurity and technology solutions company committed to helping organizations navigate the evolving digital threat landscape. We bring together cybersecurity expertise, technology-driven innovation, and practical industry knowledge to help businesses protect their digital assets, build secure applications, and strengthen their security posture.",
+    "Our expertise spans cybersecurity services, software development, and professional training. From identifying vulnerabilities and securing applications to developing technology solutions and building cybersecurity capabilities, we focus on delivering practical, reliable, and business-oriented outcomes.",
+    "At Bytes Encrypt, we believe security is not just about preventing attacks—it’s about enabling businesses to innovate, grow, and operate with confidence in an increasingly connected world.",
   ],
   highlightsHeading: "How we work in practice",
   highlights: [

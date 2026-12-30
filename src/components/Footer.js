@@ -1,7 +1,5 @@
 "use client";
 
-import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { HugeiconsIcon } from "@hugeicons/react";
 import {
@@ -10,20 +8,9 @@ import {
   Linkedin01Icon,
   NewTwitterIcon,
 } from "@hugeicons/core-free-icons";
-import Button from "@/components/common/Button";
 import SafeImage from "@/components/ui/SafeImage";
 
 export default function Footer() {
-  const [newsletterEmail, setNewsletterEmail] = useState("");
-  const [subscribed, setSubscribed] = useState(false);
-
-  const handleNewsletter = (e) => {
-    e.preventDefault();
-    if (!newsletterEmail) return;
-    setSubscribed(true);
-    setNewsletterEmail("");
-  };
-
   const saveReturnScroll = () => {
     try {
       sessionStorage.setItem(
@@ -59,55 +46,10 @@ export default function Footer() {
         className="absolute inset-0 bg-gradient-to-b from-[#0D0F14]/78 via-[#12151B]/75 to-[#14171F]/90"
       />
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Newsletter Row */}
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-10 border-b border-white/10">
-          <div>
-            <p className="text-sm font-medium text-white">
-              Security advisories &amp; practical notes
-            </p>
-            <p className="mt-1 text-xs text-slate-300">
-              Occasional write-ups on real vulnerabilities and defense—never
-              spam.
-            </p>
-          </div>
-
-          <form
-            onSubmit={handleNewsletter}
-            className="flex flex-col sm:flex-row gap-2.5 w-full md:w-auto"
-          >
-            <input
-              type="email"
-              required
-              aria-label="Email for security notes"
-              value={newsletterEmail}
-              onChange={(e) => setNewsletterEmail(e.target.value)}
-              placeholder={
-                subscribed ? "Subscribed — thank you" : "Enter work email"
-              }
-              className="w-full sm:w-64 rounded-md bg-[#0E2F6B] px-4 py-2.5 text-xs text-white placeholder:text-slate-400 focus:outline-2 focus:outline-[#3B82F6]"
-            />
-            <Button type="submit" variant="primary">
-              Subscribe
-            </Button>
-          </form>
-        </div>
-
         {/* Main Footer Grid */}
         <div className="py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-8">
           <div className="lg:col-span-2">
-            <Link href="/" className="inline-flex items-center">
-              <span className="inline-flex items-center rounded-xl border border-white/15 bg-[#0B1026] px-3 py-1 shadow-sm">
-                <Image
-                  src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_dark.svg"
-                  alt="Bytes Encrypt"
-                  width={256}
-                  height={64}
-                  className="h-14 sm:h-16 w-auto object-contain"
-                  unoptimized
-                />
-              </span>
-            </Link>
-            <p className="mt-3 text-xs leading-relaxed text-slate-300 max-w-xs">
+            <p className="text-sm sm:text-base leading-relaxed text-slate-300 max-w-xs">
               Offensive security testing, cloud hardening, security-first
               software development, and live-lab training.
             </p>
@@ -155,8 +97,8 @@ export default function Footer() {
           </div>
 
           <div>
-            <p className="text-xs font-semibold text-white">Services</p>
-            <ul className="mt-3 space-y-2 text-xs text-slate-300">
+            <p className="text-sm sm:text-base font-semibold text-white">Services</p>
+            <ul className="mt-3 space-y-2.5 text-sm text-slate-300">
               <li>
                 <Link
                   href="/services/cyber-security"
@@ -185,8 +127,8 @@ export default function Footer() {
           </div>
 
           <div>
-            <p className="text-xs font-semibold text-white">Cyber Security</p>
-            <ul className="mt-3 space-y-2 text-xs text-slate-300">
+            <p className="text-sm sm:text-base font-semibold text-white">Cyber Security</p>
+            <ul className="mt-3 space-y-2.5 text-sm text-slate-300">
               <li>
                 <Link
                   href="/services/cyber-security#penetration-testing"
@@ -223,8 +165,8 @@ export default function Footer() {
           </div>
 
           <div>
-            <p className="text-xs font-semibold text-white">Company</p>
-            <ul className="mt-3 space-y-2 text-xs text-slate-300">
+            <p className="text-sm sm:text-base font-semibold text-white">Company</p>
+            <ul className="mt-3 space-y-2.5 text-sm text-slate-300">
               <li>
                 <Link
                   href="/about"
@@ -253,8 +195,8 @@ export default function Footer() {
           </div>
 
           <div>
-            <p className="text-xs font-semibold text-white">Direct Contact</p>
-            <ul className="mt-3 space-y-2 text-xs text-slate-300">
+            <p className="text-sm sm:text-base font-semibold text-white">Direct Contact</p>
+            <ul className="mt-3 space-y-2.5 text-sm text-slate-300">
               <li>
                 <a
                   href="mailto:contact@bytesencrypt.com"
@@ -276,7 +218,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-300">
+        <div className="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-300">
           <p>&copy; 2026 Bytes Encrypt. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <Link
