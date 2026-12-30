@@ -167,7 +167,7 @@ export default function Navbar() {
               alt="Bytes Encrypt"
               width={340}
               height={64}
-              className="h-14 sm:h-16 w-[280px] sm:w-[340px] object-fill -ml-4 sm:-ml-5"
+              className="h-14 sm:h-16 w-[280px] sm:w-[340px] object-fill -ml-5 sm:-ml-6"
               priority
               unoptimized
             />
