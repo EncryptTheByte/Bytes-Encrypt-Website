@@ -167,7 +167,7 @@ export default function Navbar() {
               alt="Bytes Encrypt"
               width={340}
               height={64}
-              className="h-14 sm:h-16 w-[280px] sm:w-[340px] object-fill -ml-5 sm:-ml-6"
+              className="h-14 sm:h-16 w-[280px] sm:w-[340px] object-fill -ml-8 sm:-ml-8"
               priority
               unoptimized
             />
@@ -245,11 +245,10 @@ export default function Navbar() {
                           href={item.href}
                           role="menuitem"
                           onClick={(e) => handleHashNavigation(e, item.href)}
-                          className={`rounded-lg px-4 py-2.5 text-[14px] font-medium transition-colors ${
-                            active
-                              ? "bg-[#F4F8FF] text-[#0B4FF0] font-semibold"
-                              : "text-[#081C44] hover:bg-[#F8FAFF] hover:text-[#0B4FF0]"
-                          }`}
+                          className={`rounded-lg px-4 py-2.5 text-[14px] font-medium transition-colors ${active
+                            ? "bg-[#F4F8FF] text-[#0B4FF0] font-semibold"
+                            : "text-[#081C44] hover:bg-[#F8FAFF] hover:text-[#0B4FF0]"
+                            }`}
                         >
                           {item.label}
                         </Link>
@@ -368,7 +367,7 @@ export default function Navbar() {
             <div className="mt-6 space-y-5">
               <div>
                 <p className="inline-flex items-center rounded-full bg-gradient-to-r from-[#4338CA] via-[#0B4FF0] to-[#0D9488] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-white shadow-xs mb-3">
-                 Our Offerings
+                  Our Offerings
                 </p>
                 <div className="space-y-2.5">
                   {PILLARS.map((pillar, idx) => (
@@ -406,7 +405,7 @@ export default function Navbar() {
                       (link.href === "/"
                         ? pathname === "/"
                         : pathname === link.href ||
-                          pathname?.startsWith(`${link.href}/`))
+                        pathname?.startsWith(`${link.href}/`))
                     }
                     onClick={(e) => handleHashNavigation(e, link.href)}
                   />
