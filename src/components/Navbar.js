@@ -165,9 +165,9 @@ export default function Navbar() {
             <Image
               src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_transparent.svg"
               alt="Bytes Encrypt"
-              width={240}
-              height={40}
-              className="h-9 sm:h-10 w-[200px] sm:w-[240px] object-fill"
+              width={340}
+              height={64}
+              className="h-14 sm:h-16 w-[280px] sm:w-[340px] object-fill -ml-4 sm:-ml-5"
               priority
               unoptimized
             />
@@ -349,9 +349,9 @@ export default function Navbar() {
                 <Image
                   src="/BytesEncrypt_brand_kit/1_logo/with_text/vector/with_text_transparent.svg"
                   alt="Bytes Encrypt"
-                  width={200}
-                  height={36}
-                  className="h-9 w-[200px] object-fill"
+                  width={230}
+                  height={44}
+                  className="h-11 w-[230px] object-fill -ml-4"
                   unoptimized
                 />
               </Link>

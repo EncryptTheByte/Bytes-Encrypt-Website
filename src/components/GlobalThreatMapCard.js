@@ -5,7 +5,16 @@ import { HugeiconsIcon } from "@hugeicons/react";
 import { Globe02Icon } from "@hugeicons/core-free-icons";
 
 export default function GlobalThreatMapCard() {
+  const [src, setSrc] = useState("/api/threat-map?v=2");
   const [imgError, setImgError] = useState(false);
+
+  const handleImgError = () => {
+    if (src.startsWith("/api/threat-map")) {
+      setSrc("/threat-map.svg");
+      return;
+    }
+    setImgError(true);
+  };
 
   return (
     <div className="w-full flex flex-col rounded-2xl border-2 border-[#0B4FF0]/30 bg-[#F8FBFF] shadow-[0_24px_65px_-18px_rgba(8,28,68,0.16)] overflow-hidden">
@@ -28,11 +37,12 @@ export default function GlobalThreatMapCard() {
           </div>
         ) : (
           <img
-            src="/threat-map.svg"
+            key={src}
+            src={src}
             alt="Global Cyber Threat Intelligence Map displaying live threat origins and recent observations"
             decoding="async"
             fetchPriority="high"
-            onError={() => setImgError(true)}
+            onError={handleImgError}
             className="w-full h-full object-contain select-none"
           />
         )}
